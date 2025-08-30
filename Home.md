@@ -1,6 +1,3 @@
-Welcome to the stagepi wiki!
-# StagePi
-
 # Stage Pi: Digital Stage Box Using Raspberry Pi
 
 ## Project Description
