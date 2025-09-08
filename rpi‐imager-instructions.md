@@ -3,4 +3,4 @@
 <img width="545" height="659" alt="Enable ssh" src="https://github.com/user-attachments/assets/747087a9-77dd-4aea-a56a-31ad6331aa28" />
 <img width="545" height="659" alt="Set Password" src="https://github.com/user-attachments/assets/f91c7a3f-f8ec-4637-9bf8-c848c1438a9a" />
 <img width="686" height="483" alt="Customize the image" src="https://github.com/user-attachments/assets/be4570cf-bb59-487b-a9c9-6432121e6689" />
-<img width="545" height="659" alt="Screenshot From 2025-09-08 21-11-27" src="https://github.com/user-attachments/assets/469dc588-1098-4e75-ab46-5cfe6526eaf1" />
+<img width="545" height="659" alt="Set user and pasword" src="https://github.com/user-attachments/assets/469dc588-1098-4e75-ab46-5cfe6526eaf1" />
