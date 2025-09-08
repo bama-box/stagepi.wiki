@@ -1,6 +1,7 @@
 ### 1. Get the Image
 Download the latest StagePi image
 
+
 ### 2. Burn with Raspberry Pi Imager
 - Download [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
 
@@ -21,7 +22,7 @@ The Imager can also preconfigure advanced settings like user credentials and SSH
 >
 ><img width="686" height="483" alt="Choose Device" src="https://github.com/user-attachments/assets/4bfb7a3b-e5fa-4fca-9c97-5dbf04fe346d" />
 
-># Click on Choose OS -> then select Custom OS
+># Click on Choose OS -> then select Custom OS, select the image*.zip with the StagePI image
 >
 ><img width="686" height="483" alt="Use Custom" src="https://github.com/user-attachments/assets/a54e7311-3811-4ec4-8870-52d0e8421b8c" />
 
