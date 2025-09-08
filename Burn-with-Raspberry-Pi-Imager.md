@@ -1,3 +1,18 @@
+### 1. Get the Image
+Download the latest StagePi image
+
+### 2. Burn with Raspberry Pi Imager
+- Download [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+
+The Raspberry Pi Imager is the official, user-friendly tool from the Raspberry Pi Foundation for writing operating systems to an SD card.
+The Imager can also preconfigure advanced settings like user credentials and SSH, allowing for a quick, "headless" setup without needing a monitor or keyboard.
+
+- Insert microSD card
+- Open Imager → **Choose OS** → **Use custom** → Select StagePi image
+- Choose your SD card → Click **Write**
+- Eject card and insert into Raspberry Pi
+
+
 ># Start the rpi-imager
 >
 ><img width="690" height="484" alt="main" src="https://github.com/user-attachments/assets/90e51128-ab3e-42c2-a677-51f29e620dab" />
