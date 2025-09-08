@@ -1,5 +1,5 @@
 ### 1. Get the Image
-Download the latest StagePi image
+Download the latest [StagePi image](https://github.com/bama-box/stagepi/releases)
 
 
 ### 2. Burn with Raspberry Pi Imager
